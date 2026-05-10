@@ -1,0 +1,4 @@
+pygame-ce>=2.4.0
+pygbag>=0.8.0
+pygame==2.5.2
+asyncio
